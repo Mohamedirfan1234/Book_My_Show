@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book My Show</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>🎬 Book My Show</h1>
+  </header>
+
+  <main>
+    <!-- User Controls -->
+    <section class="controls">
+      <input id="name" type="text" placeholder="Enter your name" />
+
+      <button id="holdBtn">Checkout (Hold Seat)</button>
+      <button id="confirmBtn">Confirm Booking</button>
+      <button id="cancelBtn">Cancel Hold</button>
+    </section>
+
+    <!-- Seat Details Panel -->
+    <section class="status-panel">
+      <h2>Seat Details</h2>
+      <p><strong>Status:</strong> <span id="statusText">-</span></p>
+      <p><strong>Seat:</strong> <span id="seatText">-</span></p>
+      <p><strong>Booking ID:</strong> <span id="bookingText">-</span></p>
+      <p><strong>Held By:</strong> <span id="heldByText">-</span></p>
+
+      <details>
+        <summary>Seat Snapshot</summary>
+        <pre id="snapshot"></pre>
+      </details>
+    </section>
+
+    <!-- Seat Grid -->
+    <section class="seat-grid-container">
+      <h2>Select Seats</h2>
+      <div id="seats" class="seat-grid"></div>
+    </section>
+
+    <!-- Legend -->
+    <section class="legend">
+      <div><span class="box available"></span> Available</div>
+      <div><span class="box held"></span> Held</div>
+      <div><span class="box booked"></span> Booked</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
